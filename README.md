@@ -2,7 +2,7 @@
 
 **Full Stack Developer** in Nonthaburi, Thailand
 
-I build web apps with Python and Django, from system and screen design through deployment and support. Before that, I worked on the back end of an ERP system in C#/.NET and SQL Server. I have about 3 years of experience.
+I build web apps with Python and Django, from system and screen design through deployment and support. Before that, I worked on the backend of an ERP system in C#/.NET and SQL Server. I have about 3 years of experience.
 
 [LinkedIn](https://www.linkedin.com/in/krisda-likidtaveesin-507624256)
 
@@ -14,7 +14,7 @@ These are company projects, so the source code is private.
 
 A web app that lets users load sales data from Excel and PDF files into a database themselves.
 
-- Built the front end and back end, including a preview page that checks data against master data before saving
+- Built the frontend and backend, including a preview page that checks data against master data before saving
 - Used the Gemini API to extract purchase order data from PDFs as JSON
 - Traced a decimal mismatch between Excel and the web app to its cause by inspecting the XML inside the workbook
 - Deployed with PM2 and Uvicorn, and support the system in production
@@ -25,7 +25,7 @@ A web app that lets users load sales data from Excel and PDF files into a databa
 
 A web app where planners group master data changes into scenarios and submit them for approval.
 
-- Designed the system and its screens, and work on both the front end and back end
+- Designed the system and its screens, and work on both the frontend and backend
 - Added LDAP login and role-based permissions
 
 `Python` `Django` `SQL Server` `LDAP`
@@ -39,7 +39,7 @@ A desktop app in which AI checks CAD models against specifications before an eng
 
 `Python` `FastAPI` `Electron` `MCP` `PostgreSQL`
 
-### ERP back end (2023–2024)
+### ERP backend (2023–2024)
 
 - Built a shared approval module with configurable rules, used by 5–6 other modules
 - Developed invoice APIs with an executive approval step
@@ -51,8 +51,8 @@ A desktop app in which AI checks CAD models against specifications before an eng
 
 | Area | Tools |
 | --- | --- |
-| Back end | Python, Django, FastAPI, C#, .NET Framework, pandas |
-| Front end | HTML, CSS, JavaScript, Tailwind CSS, DaisyUI, Electron |
+| Backend | Python, Django, FastAPI, C#, .NET Framework, pandas |
+| Frontend | HTML, CSS, JavaScript, Tailwind CSS, DaisyUI, Electron |
 | Databases | SQL Server, PostgreSQL, MySQL, Redis |
 | Deployment and tools | PM2, Uvicorn, Git, GitLab, Postman, LDAP |
 | AI | Gemini API, MCP, Claude Code |
